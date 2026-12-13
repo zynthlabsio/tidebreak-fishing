@@ -1,0 +1,3 @@
+import{SPECIES}from'./config.js';
+export function createFish(rng,depth,bait,minute){const pool=SPECIES.filter(s=>s.depth<=depth+1&&!(s.id===11&&minute<600)),weights=pool.map(s=>s.rarity*(s.id>7&&bait===2?2:1));let roll=rng()*weights.reduce((a,b)=>a+b,0),species=pool[0];for(let i=0;i<pool.length;i++){roll-=weights[i];if(roll<=0){species=pool[i];break}}return{species,weight:+(species.min+rng()*(species.max-species.min)).toFixed(1),phase:rng()*Math.PI*2,x:240+rng()*860,y:260+rng()*130}}
+export function swim(f,dt,t){if(f){f.phase+=dt*(.8+f.species.fight);f.x+=Math.sin(t*.7+f.phase)*dt*9;f.y+=Math.sin(f.phase*1.7)*dt*3}}

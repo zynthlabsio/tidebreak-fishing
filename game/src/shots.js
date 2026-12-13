@@ -1,0 +1,1 @@
+import{stageShot}from'./world.js';export function shotFromQuery(){const q=new URLSearchParams(location.search),name=q.get('shot');return name&&['cover','shop','dusk','haul'].includes(name)?stageShot(name,Number(q.get('seed'))||20261213):null}
