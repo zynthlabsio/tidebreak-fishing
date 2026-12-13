@@ -2,7 +2,7 @@
 
 A one day fishing story starring Mara Voss: cast across teal water, read each bite, balance tension, and decide whether to keep or sell before the amber light fades. Old Tomas calls the cove’s big moments over the radio.
 
-![make.fun best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg) ![rank](https://make.fun/badge/best-fishing-game-20261213-1200/maungzy86/tidebreak-fishing/rank.svg) ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/maungzy86/tidebreak-fishing/reward.svg)
+![make.fun best-fishing-game-20261213-1200](https://make.fun/badge/best-fishing-game-20261213-1200.svg) ![rank](https://make.fun/badge/best-fishing-game-20261213-1200/zynthlabsio/tidebreak-fishing/rank.svg) ![reward](https://make.fun/badge/best-fishing-game-20261213-1200/zynthlabsio/tidebreak-fishing/reward.svg)
 
 [make.fun — best-fishing-game-20261213-1200](https://make.fun/bounty/best-fishing-game-20261213-1200)
 
